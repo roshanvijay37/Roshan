@@ -1,0 +1,444 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>StatusHD market report (draft 3)</title>
+<style>
+body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1a1a1a;background:#fafaf7;margin:0}
+main{max-width:820px;margin:0 auto;padding:24px 18px 80px}
+h1{font-size:1.7rem;line-height:1.25} h2{font-size:1.3rem;margin-top:2.2em;border-top:1px solid #ddd;padding-top:1em}
+table{border-collapse:collapse;width:100%;font-size:.9rem;display:block;overflow-x:auto}
+th,td{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top} th{background:#efefe9}
+blockquote{margin:1em 0;padding:.5em 1em;border-left:3px solid #2a7;background:#eef7f1}
+code{background:#eee;padding:1px 4px;border-radius:3px;font-size:.88em} hr{border:0}
+</style></head><body><main>
+<h1>StatusHD: market, competitors and customers</h1>
+<p>15 December 2026. Draft 3 (final for this round). Since draft 2 it adds market sizing, cost per payer by channel, search visibility, creators, Karnataka prospects, platform risk, and regional-language YouTube.</p>
+<p><strong>How to read this.</strong> Each fact has a source in the databases (<code>deliverables/StatusHD-market-intel.xlsx</code>). Labels: <strong>verified</strong> = the source was opened and checked; <strong>claim</strong> = what a company says about itself; <strong>inferred</strong> = my reasoning. Sections marked <em>thin</em> rest on partial research and need more work. Nothing was posted, sent or bought.</p>
+<hr />
+<h2>1. Executive summary</h2>
+<ol>
+<li><strong>The problem is real, current and widespread.</strong> 291 checked public complaints (2024–Dec 2026) from India, Nigeria, Malaysia, Indonesia and elsewhere. The free tricks people used ("send to yourself in HD, then forward") are widely reported as broken in 2026: 69 of 98 checked YouTube comments say so.</li>
+<li><strong>StatusHD works, but only for a narrow group.</strong> 54 people have paid (41 active now, about Rs 10,250 a month). 44 of the 54 sent 11 or more videos. Of 319 people who tried exactly one video, 2 paid. The buyer is someone who posts often, and is very often an iPhone owner (39% of recent files are <code>.mov</code>).</li>
+<li><strong>Five threats, most of them new this autumn:</strong></li>
+<li><strong>WhatsApp is starting to sell the fix itself.</strong> Since 11 Dec 2026, "original quality" (uncompressed) photo and video sending is rolling out to some beta users as part of the paid WhatsApp Plus plan (about ₹79 or $2.50 a month). It covers chats; <strong>Status is not mentioned yet</strong>. If it reaches Status, the core use case shrinks to people who won't pay Meta.</li>
+<li><strong>Another product called "StatusHD" exists and is older than yours.</strong> It is run from Lagos, Nigeria. Its Android app was released 12 Aug 2026 and its iOS app 2 Sep 2026; your service went live 20 Sep and your Play app 2 Oct. It charges Rs 499 a month in India, handles <strong>photos</strong>, and on 8 Dec added the same "we send it back to your WhatsApp" mechanism. Name, trademark and search risk is real.</li>
+<li><strong>A free competitor exists.</strong> StatusDrop, by a solo developer in Karnataka, is free and open source with 5,000+ installs. It is fragile (its numbers keep getting limited), but it sets the price anchor at zero. <strong>On 5 Dec 2026 its founder promoted it in r/mangalore</strong> ("8.25K+ downloads").</li>
+<li><strong>The name is crowded, not just doubled.</strong> Four other Play apps use "StatusHD", and three of them appeared before yours (Apr, Aug and Sep 2026). For a search of "statushd" in India, the Nigerian app ranks 1st and yours 2nd.</li>
+<li><strong>The category is flooded.</strong> 62 HD-status apps on Play, 35 of them launched in 2026; about a dozen new paid iOS ones. PureStatus (5M+ Play, 94k iOS ratings) and Upload High Quality Status (500k+, ad-funded, no purchases) hold the top of almost every search.</li>
+<li><strong>The instruction you give customers may be wrong.</strong> Your reply note says "forward it to My Status. Don't save it and post it again". StatusDrop's own tests (29 Aug 2026) found the opposite: <strong>a direct forward gets re-compressed</strong>, and a saved, re-sent-in-HD copy stays sharp. The Nigerian StatusHD claims a direct forward is fine, but it sends files of 16 MB or less; your median is 44.5 MB. <strong>Run the 5-route phone test in <code>findings/posting-path.md</code> this week.</strong></li>
+<li><strong>The best customers to win are people you already have.</strong> 21 Indian users sent a video in the past 14 days without a plan. 8 lapsed subscribers tried again and were refused. 15 renewals fall due within 7 days. No outside lead list is as warm.</li>
+<li><strong>Nobody can find you yet.</strong> statushd.in appeared in 0 of 37 searches, including a search for its own name, and the Play app has no ratings. Rivals hold the results with App Store pages, Samsung forum threads and blog posts that are re-dated every few weeks. Every paid channel except Google Search at capped bids costs more per payer than a payer is worth (about ₹500).</li>
+<li><strong>Brutal answer on size.</strong> As a consumer utility at Rs 250 a month, StatusHD is a real but small business: probably hundreds of paying users, not tens of thousands, and exposed to one WhatsApp update (inferred). The bigger opportunity is a <strong>photos + videos, app-based, card-payable product sold abroad</strong>, which is what your competitors are building, or a <strong>B2B route</strong> (studios, editors, poster apps). Both are untested.</li>
+</ol>
+<hr />
+<h2>2. Market opportunity</h2>
+<ul>
+<li><strong>Users.</strong> WhatsApp has more than 500 million users in India (TechCrunch, Dec 2025), and 94% of them open it daily (Sensor Tower via TechCrunch). Premium phones (Rs 30k+) were 22% of 2025 shipments (Counterpoint). Those are the phones that shoot sharp 4K/HDR video that Status then ruins.</li>
+<li><strong>Search demand (your own Keyword Planner, 9 Oct 2026).</strong> About 20k fix-intent searches a month in India (25–35k with the long tail). Bids $0.02–0.31, competition Low.</li>
+<li><strong>What people type (verified autocomplete, 3,338 phrases).</strong> 614 are "fix" questions and 558 "how-to". 127 are about <strong>photos</strong>. 40 contain "mod apk / crack / premium unlocked", against 9 containing "price / subscription". That is a strong signal that many searchers won't pay.</li>
+<li><strong>Competitor scale (verified).</strong> PureStatus iOS: about 2.5M downloads estimated by MWM, 4.49★ from 8,653 ratings. StatusDrop: 5,000+ Play installs in two months. Other StatusHD: Play shows 1,000+ installs; it claims 40,000+ downloads and 3,000 daily users across both stores (claim).</li>
+<li><strong>Weddings (context).</strong> CAIT projected about 46 lakh weddings in Nov–Dec 2025. SKPA, the coastal photographers' body, had about 3,800 members in 14 zones (2015 figure, stale).</li>
+</ul>
+<p><strong>Sizing, inferred</strong> (full working in <code>findings/market.md</code>):
+- <strong>Pool.</strong> About 50–100M Indian WhatsApp users have phones where the blur is visible. That is a pool, not a market.
+- <strong>Who pays.</strong> In India and SE Asia, about 1.4% of app downloads pay, worth about US$14 a payer after year 1 (RevenueCat 2026). By that maths, PureStatus has probably earned about <strong>US$1.7M over its whole life</strong>: a ceiling for the category, not a promise.
+- <strong>StatusHD's own ceiling as run today.</strong> 600–1,500 trials a month gives <strong>110–560 active payers</strong>, about <strong>₹28k–1.4 lakh a month</strong>. You have 41 now, so there is room to grow inside today's model.
+- <strong>Beyond that</strong> needs four things together: a yearly plan (36% of buyers still paying after a year vs 7–9% for monthly), photos, in-app payment abroad, and studio plans.
+- <strong>Verdict.</strong> A profitable niche service, not a mass app. For investors, the bigger story has to be businesses and photos.</p>
+<h2>3. Customer pain database</h2>
+<p>291 checked complaints: <code>complaints</code> sheet.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Rows</th>
+<th>Main pains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Play reviews of competitors (all 2026)</td>
+<td>150</td>
+<td>app failed (79), refund/double charge (34), paywall (26), still blurry after paying (23), registration loop (16)</td>
+</tr>
+<tr>
+<td>YouTube comments (2026)</td>
+<td>98</td>
+<td>free trick no longer works (69), still blurry (40), photos (6), iPhone (10)</td>
+</tr>
+<tr>
+<td>Samsung/Nothing communities, Medium, App Store</td>
+<td>43</td>
+<td>flagship owners' Status blurry (S23/S24/S25 Ultra), HDR washed out, "send as document" advice</td>
+</tr>
+<tr>
+<td>X and Threads</td>
+<td>11</td>
+<td>Malaysia/Indonesia/Nigeria: "4K becomes 240p on Status"</td>
+</tr>
+<tr>
+<td>Reddit (archive)</td>
+<td>5</td>
+<td>trick patched; 10 MB cut to 5 MB; blurry when adding music. Reddit overall is quiet on this (about a dozen posts in 18 months)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PureStatus is getting angrier (verified, 4,000 English Play reviews).</strong> 1–3★ reviews were 13–17% a month from Apr to Sep 2026, then 30% in October and 33% in November, after it cut its free tier. Reviews that mention paying rose from about 3% to about 10%. Indonesian reviews are worse: 54% low in November.</p>
+<h2>4. Unhappy customers: original evidence</h2>
+<p>Every row in the <code>complaints</code> sheet has its original link and a verification mark. The ones most useful to act on:</p>
+<ul>
+<li><strong>Business and creator voices:</strong> a Samsung user "as a business owner" (S23/S24 Ultra, 2024); a makeup business (@neelu.makeovers, Feb 2026); an editor (AMAN EDITX, Jun 2026); CapCut creators; a paid PureStatus "premium customer" asking for the full 90 s in 1080p without splitting (Apr 2026).</li>
+<li><strong>Paid and let down (competitors):</strong> an Indonesian hijab maker "already paid, still server down" (Oct 2026); a Tanzanian subscriber charged again after two weeks (Sep 2026); Spanish-speaking annual subscribers with no refund (May 2026).</li>
+<li><strong>One row failed:</strong> a Samsung thread now returns 404 (in the Rejected sheet).</li>
+</ul>
+<h2>5. Competitor matrix</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>StatusHD (you)</th>
+<th>PureStatus</th>
+<th>StatusHD (Nigeria, DUALONA/kxSplash)</th>
+<th>StatusDrop</th>
+<th>Clear Status / Upload HQ / StatHD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How</td>
+<td>Send video as document → service sends it back → you forward</td>
+<td>App processes on phone/server</td>
+<td>App optimises on phone; since 8 Dec sends to your WhatsApp via the <strong>official</strong> Cloud API</td>
+<td>App splits on phone; bot sends back (Baileys + Cloud API)</td>
+<td>On-phone compressors/splitters</td>
+</tr>
+<tr>
+<td>Photos</td>
+<td><strong>No</strong></td>
+<td>Yes</td>
+<td><strong>Yes</strong></td>
+<td>Yes (as 5 s clips)</td>
+<td>Varies</td>
+</tr>
+<tr>
+<td>Max</td>
+<td>80 MB, one piece</td>
+<td>Splits</td>
+<td>Splits into 30 s parts (16 MB API cap)</td>
+<td>29 s parts or one 90 s / 45 MB</td>
+<td>Splits</td>
+</tr>
+<tr>
+<td>Price India</td>
+<td>Rs 250 / 30 days, manual UPI</td>
+<td>Subscription (prices vary by country)</td>
+<td><strong>Rs 499/mo, Rs 3,499/yr</strong> auto-renew; free 5 deliveries/mo; ads</td>
+<td>Free; "paid passes" planned</td>
+<td>Freemium + ads</td>
+</tr>
+<tr>
+<td>Scale</td>
+<td>54 payers</td>
+<td>~2.5M iOS downloads (MWM estimate)</td>
+<td>Play 1,000+; claims 40k</td>
+<td>5,000+ installs</td>
+<td>100k–1M+ each (see sheet)</td>
+</tr>
+<tr>
+<td>Weak spots</td>
+<td>No photos, manual pay, one PC, unofficial automation, India-only app</td>
+<td>Paywall anger, failures, refunds</td>
+<td>Tiny ratings, 16 MB cap forces splits, ads, tracking</td>
+<td>Numbers limited daily, 7 deliveries per number per day</td>
+<td>Still blurry, ads, watermarks</td>
+</tr>
+<tr>
+<td>Threat</td>
+<td>—</td>
+<td>High abroad</td>
+<td><strong>High (name + same mechanism + photos)</strong></td>
+<td>Medium (free)</td>
+<td>Low</td>
+</tr>
+</tbody>
+</table>
+<p>The full rows are in the <code>competitors</code> sheet: 88 Play apps and 15 iOS apps with prices in 6 countries.</p>
+<p><strong>Where your app stands on Play (India):</strong> rank 6–22 in 14 of 105 searches, absent from the rest; 50+ installs, no ratings. Ten ratings from current subscribers is the cheapest lift.</p>
+<p><strong>What iPhone users in India pay today (verified store pages):</strong>
+- PureStatus ₹199/week, ₹299/month, ₹2,999/year.
+- Clear Status ₹99/week, ₹249/month.
+- Crisp ₹299/month.
+- Nigerian StatusHD ₹499/month.
+- Clear Status HD ₹799/month.
+- Pay-per-video: CleanStatus 3 videos ₹99, HD Status 50 sends ₹99, WhatStatHD ₹99 day pass.</p>
+<p><strong>Your ₹250 is mid-market. Packs and weekly plans are already normal.</strong></p>
+<h2>6. Unsolved problems and openings</h2>
+<ol>
+<li><strong>Photos.</strong> 82 photo complaints in your October survey, 127 photo search phrases, and 6 photo requests in your own chats. Every serious rival now does photos; you don't. <em>Cheapest fix: accept images and return them as files.</em></li>
+<li><strong>One 90 s clip without splitting.</strong> Paying users ask for this by name. You can deliver up to 80 MB in one piece; API-based rivals are stuck at 16 MB. <strong>This is your real technical edge. Say it everywhere.</strong></li>
+<li><strong>iPhone HDR / Dolby Vision washed out.</strong> Recurring forum complaint. You already handle HDR (<code>hdr_mode</code>). Market it to iPhone owners.</li>
+<li><strong>Getting a sharp result onto Status reliably.</strong> Rivals now print multi-step posting guides. Whoever makes this one tap wins.</li>
+<li><strong>Business Status in bulk.</strong> Poster apps (AdBanao 1M+, Brands.live 10M+, Kaagaz 10M+) sell "daily status videos" to shopkeepers at Rs 2,249–3,249 a year, but no review complains about quality after posting (verified, 16 apps). The pain is not felt there yet. <em>Hypothesis, untested.</em></li>
+<li><strong>Programmatic Status posting.</strong> Unofficial API vendors (Z-API, GREEN-API, 2Chat) sell "post video to Status" endpoints, capped at 10 MB on Z-API. There is a B2B gap for HD Status via API, but it has the same ban risk.</li>
+</ol>
+<h2>7. Qualified prospect database</h2>
+<p>41 prospects in the <code>prospects</code> sheet, all with live profiles checked:
+- <strong>6 at level A</strong>, who said the pain in public: a photographer, a makeup business, an editor and creators.
+- <strong>35 at level C</strong>, who fit the profile only:
+  - 12 wedding studios in Mangalore and Udupi, and 11 local shops.
+  - 7 wedding studios elsewhere in Karnataka: Hubballi (40k followers), Bengaluru, Mysuru and Shivamogga.
+  - <strong>3 Kannada Status-content pages</strong>, a new partner segment. They post clips that followers repost to Status. kannada__insta__page has 367k followers. The offer is a share of every paid signup, not a flat fee.
+  - 2 Hubballi media pages, for use around Digi Photo Expo in January.</p>
+<p>No local business showed the pain publicly; Instagram hides bios from logged-out visitors, so few contacts could be confirmed. <strong>The strongest prospects are your own 127 refused or lapsed users.</strong></p>
+<h2>8. Outreach messages</h2>
+<p>Draft text is in each prospect row. Principles: one line on the problem in their words, a free side-by-side of one of <em>their</em> videos, an honest "I make StatusHD", and no claim about hardware or WhatsApp behaviour that isn't verified. For your own lapsed users:</p>
+<blockquote>
+<p>"Hi, you sent us a video last week but your plan had ended, so it wasn't processed. Want it back sharp today? Rs 250 for 30 days: [UPI link]. Reply here if you have questions."</p>
+</blockquote>
+<h2>9. SEO and content</h2>
+<p>Full working in <code>findings/serp.md</code> (37 searches; the search engine is US-based, so Indian positions may differ).
+- <strong>statushd.in appeared in 0 of 37 searches, even for its own name.</strong> Search Console has no data for it: it needs verifying, which can be done by DNS with your OK.
+- <strong>App Store listings take most of the top results for "best app" searches.</strong> Samsung forums and tool-vendor blogs (Wondershare, HitPaw) win the "why" and "fix" searches, with long pages re-dated every week or two.
+- <strong>Open gaps:</strong>
+  - Hindi/Hinglish answers ("blur kyu hota hai"), where only old English pages rank.
+  - "PureStatus alternative", which returns software-directory junk.
+  - Kannada.</p>
+<ul>
+<li>statushd.in is one thin page: one hidden heading, no text answers, no FAQ, no structured data, 5 URLs in the sitemap. It cannot rank for the 614 "fix" and 558 "how-to" questions.</li>
+<li><strong>Pages to create first</strong> (from verified autocomplete):</li>
+<li>"WhatsApp status blurry: why and how to fix (Dec 2026)"</li>
+<li>"WhatsApp status blurry on iPhone"</li>
+<li>"Status blurry after adding music" (frequent and specific)</li>
+<li>"WhatsApp Status photo blurry"</li>
+<li>"HD Status trick not working 2026"</li>
+<li>"PureStatus alternative"</li>
+<li>Hinglish: "whatsapp status blur kyu hota hai"</li>
+<li>Languages: Kannada demand is real but older: Sagar HL Gowdru 7's Kannada how-to has 52.7k views (Dec 2023). No 2026 Kannada how-to has much reach, so the slot is open. (The 54.7k Fabing Tech video cited in draft 2 is Hindi; corrected.) Your Telugu, Malayalam, Tamil and Marathi Shorts got 160–210 views; your iPhone Short got 1,113 in 3 days. <strong>Make iPhone content first and Kannada second. Drop other regional versions.</strong> Tamil, Telugu, Malayalam and Arabic all have big how-to videos (250k–630k views), but every one dates from 2020–2024, and PureStatus already paid an Arabic creator. Telugu is the only one with 2026 activity (<code>findings/regional-intl.md</code>).</li>
+<li>YouTube: the giants are 2021–2023 Hindi videos, and 2026 copycats sit at 18–500 views. Win instead with a "the trick is dead, here's proof" side-by-side, which is the reason viewers are in the comments.</li>
+<li><em>Not done:</em> exact Google India positions. These need Search Console. The full keyword list is in the <code>keywords</code> sheet.</li>
+</ul>
+<h2>10. Acquisition</h2>
+<p>Full working is in <code>findings/channels.md</code>. Break-even is about ₹500 per payer (₹250 × an assumed 2 months), which allows ₹46 per trial.</p>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Cost per payer (inferred)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Own win-backs and renewal reminders</td>
+<td>₹0</td>
+</tr>
+<tr>
+<td>Google Search ads with bids capped near ₹2–5</td>
+<td>₹144–431</td>
+</tr>
+<tr>
+<td>Meta ads with a very good ad</td>
+<td>about ₹400; with a typical ad about ₹1,350</td>
+</tr>
+<tr>
+<td>Your Meta test</td>
+<td>₹4,564</td>
+</tr>
+<tr>
+<td>Paid Play installs</td>
+<td>₹862</td>
+</tr>
+<tr>
+<td>ShareChat leads</td>
+<td>₹1,671</td>
+</tr>
+<tr>
+<td>Nano creator reel</td>
+<td>breaks even at 43–172 trials</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conversion beats channels:</strong> 2 of 319 one-video users paid, against 23 of 32 who sent 11–30 videos. <strong>A yearly plan raises the ceiling:</strong> at ₹1,999 a year, about four times as much per payer can be spent. <strong>First ₹5,000 of ads:</strong> Google Search only, bids capped at about ₹5; stop if a trial costs more than ₹46 after ₹2,000.</p>
+<p>The benchmark sources are in the <code>facts</code> sheet.</p>
+<p><strong>Creators</strong> (<code>findings/creators.md</code>, 20 rows in the <code>creators</code> sheet):
+- <strong>Best fit:</strong> Kannada channels that already made a video on this problem. Sagar HL Gowdru 7 (179k subscribers; that video has 52.7k views), MK Studio Editing (30.4k) and Chatru Yadav Editz (27.9k). In English, Device Guardian (8.2k; 48k views on its Feb 2026 video).
+- <strong>Coastal city pages:</strong> Exploring Kudla, What's Up Kudla and similar. They have reach, but at their likely rates they cost more than a customer is worth, so barter only.
+- <strong>Other languages:</strong> Technical Wiz (Hindi, a 2026 iPhone video), and Mr India Tech and Telugu Tech Pro (Telugu). The Arabic channels CamKou and Elhamey Ahmed are for later, once foreign payment works.
+- <strong>Competitors already pay creators:</strong> PurePixel is promoted in a Telugu fix video, PureStatus in Elhamey Ahmed's Arabic video, and Panda Video Compressor in KK TECH's Tamil video. A paid link in an old high-view video is a cheap test.</p>
+<table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Route</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First 100 payers</td>
+<td>Win back own users, renewal reminders, search ads, YouTube proof videos, SKPA zone events in Mangalore and Udupi</td>
+<td>Mostly founder time</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>Card payment abroad, Android app with in-app purchase, SEO pages, creator referral done right</td>
+<td>The one PC and the ban risk become real limits</td>
+</tr>
+<tr>
+<td>10,000</td>
+<td>Needs an app-first, photo-capable product on both stores and probably the official API for small files</td>
+<td>A different product</td>
+</tr>
+</tbody>
+</table>
+<h2>11. Product improvements, ranked</h2>
+<ol>
+<li><strong>Fix the posting instruction</strong> (test the forward vs re-send path on Android, Samsung and iPhone this week).</li>
+<li><strong>Automatic renewal reminders with a one-tap UPI link</strong> (26 renewals due in 14 days).</li>
+<li><strong>Photos.</strong></li>
+<li><strong>Ask "what do you post?"</strong> on the first chat, to learn who the buyers are.</li>
+<li><strong>A smaller paid unit</strong> (a 3-video pack or 7 days) for one-off users.</li>
+<li><strong>Card payments abroad</strong> (143 foreign trials, 1 payer).</li>
+<li><strong>Rename or distinguish the brand</strong> (see section 1, point 3). At least five apps use "StatusHD"; three predate yours. Decide before any paid campaign.</li>
+<li><strong>Ask current subscribers for Play ratings.</strong> The app has none, and 10 real ratings change how it shows in search.</li>
+</ol>
+<h2>12. Pricing</h2>
+<ul>
+<li><strong>India today:</strong> Rs 250 / 30 days, manual UPI.</li>
+<li><strong>Rivals in India:</strong> PureStatus ₹199/week, ₹299/month, ₹2,999/year; Clear Status ₹99/week, ₹249/month; the other StatusHD ₹499/month; packs of 3 videos for ₹99; StatusDrop free; Upload High Quality Status free with ads. Poster apps charge shops ₹2,249–3,249 a year.</li>
+<li><strong>Abroad:</strong> PureStatus charges local prices through in-app purchase (App Store: $6.99/month in the US, ₦4,900 in Nigeria, RM14.90 in Malaysia). <strong>In-app billing is how competitors actually collect foreign money</strong>, which is the route your manual UPI cannot reach.</li>
+<li><strong>Options (inferred):</strong></li>
+<li>Keep Rs 250 a month but add Rs 49 for one video or Rs 99 for a week, to monetise the 319 one-video users.</li>
+<li>A yearly plan at about Rs 1,999, which locks in heavy users before WhatsApp Plus arrives.</li>
+<li>Abroad at $3.99 or more, but only once card payment works.</li>
+<li>Studio/editor plan, for example Rs 999 a month for 100 videos (untested).</li>
+</ul>
+<h2>13. 30-day plan</h2>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Test the forward path on 3 phones and fix the instruction. Message the 21 recent refused users and 8 lapsed subscribers. Send renewal reminders. Decide on the name question.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Add photos (file in, file out). Add Rs 49 / Rs 99 small packs. Rewrite the home page with the text answers, the price and the 90-seconds-in-one-piece claim.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Publish 4 SEO pages. Make 2 YouTube proof videos ("trick is dead"). Restart search ads after the zero-impression fix. Visit one SKPA zone meet.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Turn on card payment abroad. Contact the 6 level-A people. Measure: trials, payers, renewals.</td>
+</tr>
+</tbody>
+</table>
+<h2>14. Top 20 opportunities (ranked by revenue soon, inferred; re-ranked in draft 3)</h2>
+<ol>
+<li>Win back refused and lapsed users (₹0 per payer)</li>
+<li>Renewal reminders with a one-tap UPI link</li>
+<li>Fix the posting instruction after the 5-route phone test (protects every customer)</li>
+<li>Decide the name question before spending on ads</li>
+<li>Get found: verify statushd.in in Search Console, rewrite the home page with text answers, and ask subscribers for 10 Play ratings</li>
+<li>Small packs (₹49 one video, ₹99 a week) for one-off users</li>
+<li>Yearly plan at about ₹1,999 (four times the allowable ad spend per payer)</li>
+<li>Photos</li>
+<li>"90 seconds, one piece" and iPhone HDR positioning</li>
+<li>Google Search ads only, bids capped near ₹5, stop rule at ₹46 a trial</li>
+<li>SEO fix pages (iPhone, music, photo, "trick not working 2026", PureStatus alternative, Hinglish)</li>
+<li>YouTube proof videos ("the trick is dead"), iPhone first, then Kannada</li>
+<li>Kannada creators who already covered the problem (Sagar HL Gowdru 7, MK Studio Editing, Chatru Yadav Editz)</li>
+<li>Kannada Status-content pages on revenue share</li>
+<li>SKPA / studio plan (Mangalore and Udupi first)</li>
+<li>Card payment abroad and an Android app with in-app purchase</li>
+<li>Telugu, then Gulf/Arabic, once foreign payment works</li>
+<li>Editor plan</li>
+<li>Poster-app partnership and HD Status API for businesses (tests only)</li>
+<li>Prepare for WhatsApp Plus: watch the betas weekly, plan the pivot</li>
+</ol>
+<h2>15. Top prospects</h2>
+<p>Today: the 6 level-A people plus the 35 businesses and pages in the <code>prospects</code> sheet, and your own users (numbers in the service files, not copied here). A list of 50 needs more research batches.</p>
+<hr />
+<h2>Platform risk (see <code>findings/platform-risk.md</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Impact</th>
+<th>Do now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WhatsApp ships HD/original quality <strong>for Status</strong></td>
+<td>Severe</td>
+<td>Watch WABetaInfo weekly. Build value beyond quality: long videos in one piece, photos, studios</td>
+</tr>
+<tr>
+<td>Original quality in <strong>chats</strong> for WhatsApp Plus (₹79/month), in beta since 11 Dec 2026, Status not mentioned</td>
+<td>Medium: a price anchor</td>
+<td>Never claim "WhatsApp can't do HD". Test Plus on a phone when it reaches India</td>
+</tr>
+<tr>
+<td>Service number restricted for automation</td>
+<td>Severe</td>
+<td>Spare aged number; customer list kept outside WhatsApp; no bulk outbound; reminders slow and only to past chats</td>
+</tr>
+<tr>
+<td>Official Cloud API: 16 MB video cap, no Status endpoint</td>
+<td>Medium</td>
+<td>Not a fallback for big files</td>
+</tr>
+<tr>
+<td>Store removal over the WhatsApp trademark</td>
+<td>Low-medium</td>
+<td>Keep "WhatsApp" out of name, icon and domain; add a "not affiliated" line</td>
+</tr>
+<tr>
+<td>One home PC</td>
+<td>High</td>
+<td>Mirror the service; don't buy more demand than one machine can process</td>
+</tr>
+</tbody>
+</table>
+<h2>Markets ranked (inferred, see <code>findings/regional-intl.md</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Verdict</th>
+<th>Markets</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Focus</td>
+<td>India iPhone owners; coastal Karnataka in Kannada</td>
+</tr>
+<tr>
+<td>Enter with in-app billing</td>
+<td>Malaysia, the Gulf</td>
+</tr>
+<tr>
+<td>Wait</td>
+<td>Nigeria (payment route hard, the other StatusHD is based there); Indonesia (huge demand, angriest reviews, heavy piracy)</td>
+</tr>
+<tr>
+<td>Skip for quality content</td>
+<td>Marathi, Tulu audiences (their "status" searches are for songs)</td>
+</tr>
+</tbody>
+</table>
+<h2>What is not finished</h2>
+<ul>
+<li><strong>Waiting on you:</strong> the 5-route posting test on real phones; your OK to verify statushd.in in Search Console by DNS (then exact Google India positions can be read).</li>
+<li>B2B company list.</li>
+<li>Prospects outside Karnataka (12 done outside DK).</li>
+</ul>
+<p>The raw downloads are on disk, so each can be finished one at a time.</p>
+</main></body></html>
